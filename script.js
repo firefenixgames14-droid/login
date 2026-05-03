@@ -3,8 +3,8 @@ const error = document.getElementById("error");
 
 // Faux compte (démo uniquement)
 const fakeUser = {
-    username: "admin",
-    password: "1234"
+    username: "Lyv1400_2500",
+    password: "PommeDeTerreAuFour_/47"
 };
 
 form.addEventListener("submit", function(e) {
