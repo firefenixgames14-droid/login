@@ -18,7 +18,7 @@ form.addEventListener("submit", function(e) {
         localStorage.setItem("user", username);
 
         alert("Connexion réussie !");
-        window.location.href = "dashboard.html"; // optionnel
+        window.location.href = "https://lwjbport.wordpress.com/"; // optionnel
     } else {
         error.textContent = "Identifiants incorrects";
     }
